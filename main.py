@@ -22,3 +22,7 @@ def process_files(file1_path: str, file2_path: str, same_path: str, diff_path: s
     diff_lines = lines1.symmetric_difference(lines2)
     write_to_file(same_path, same_lines)
     write_to_file(diff_path, diff_lines)
+
+if __name__ == '__main__':
+    process_files("file1.txt", "file2.txt", "same.txt", "diff.txt")
+    print("Успішно виконно")
